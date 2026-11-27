@@ -1,0 +1,68 @@
+{
+  "accuracy": 0.4476667545478513,
+  "report": {
+    "Mitochondrial genetic inheritance disorders": {
+      "precision": 0.6572212065813529,
+      "recall": 0.37100103199174406,
+      "f1-score": 0.4742744063324538,
+      "support": 1938.0
+    },
+    "Multifactorial genetic inheritance disorders": {
+      "precision": 0.3003565062388592,
+      "recall": 0.8488664987405542,
+      "f1-score": 0.4437129690585912,
+      "support": 397.0
+    },
+    "Single-gene inheritance diseases": {
+      "precision": 0.40710209258084973,
+      "recall": 0.4403292181069959,
+      "f1-score": 0.42306425041186163,
+      "support": 1458.0
+    },
+    "accuracy": 0.4476667545478513,
+    "macro avg": {
+      "precision": 0.4548932684670206,
+      "recall": 0.5533989162797647,
+      "f1-score": 0.4470172086009689,
+      "support": 3793.0
+    },
+    "weighted avg": {
+      "precision": 0.5237255687620268,
+      "recall": 0.4476667545478513,
+      "f1-score": 0.4513908582359743,
+      "support": 3793.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      719,
+      318,
+      901
+    ],
+    [
+      26,
+      337,
+      34
+    ],
+    [
+      349,
+      467,
+      642
+    ]
+  ],
+  "labels": [
+    "Mitochondrial genetic inheritance disorders",
+    "Multifactorial genetic inheritance disorders",
+    "Single-gene inheritance diseases"
+  ],
+  "cv_scores": [
+    0.44924192485168096,
+    0.45880026367831245,
+    0.46110744891232697,
+    0.44100197758734344,
+    0.444774151005605
+  ],
+  "cv_mean": 0.4509851532070538,
+  "test_rows": 3793,
+  "train_rows": 15169
+}
