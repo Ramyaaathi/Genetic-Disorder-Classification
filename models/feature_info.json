@@ -1,0 +1,216 @@
+{
+  "features": [
+    "Patient Age",
+    "Genes in mother's side",
+    "Inherited from father",
+    "Maternal gene",
+    "Paternal gene",
+    "Blood cell count (mcL)",
+    "Mother's age",
+    "Father's age",
+    "Status",
+    "Respiratory Rate (breaths/min)",
+    "Heart Rate (rates/min",
+    "Test 1",
+    "Test 2",
+    "Test 3",
+    "Test 4",
+    "Test 5",
+    "Parental consent",
+    "Follow-up",
+    "Gender",
+    "Birth asphyxia",
+    "Autopsy shows birth defect (if applicable)",
+    "Place of birth",
+    "Folic acid details (peri-conceptional)",
+    "H/O serious maternal illness",
+    "H/O radiation exposure (x-ray)",
+    "H/O substance abuse",
+    "Assisted conception IVF/ART",
+    "History of anomalies in previous pregnancies",
+    "No. of previous abortion",
+    "Birth defects",
+    "White Blood cell count (thousand per microliter)",
+    "Blood test result",
+    "Symptom 1",
+    "Symptom 2",
+    "Symptom 3",
+    "Symptom 4",
+    "Symptom 5"
+  ],
+  "numeric": [
+    "Patient Age",
+    "Blood cell count (mcL)",
+    "Mother's age",
+    "Father's age",
+    "Test 1",
+    "Test 2",
+    "Test 3",
+    "Test 4",
+    "Test 5",
+    "No. of previous abortion",
+    "White Blood cell count (thousand per microliter)",
+    "Symptom 1",
+    "Symptom 2",
+    "Symptom 3",
+    "Symptom 4",
+    "Symptom 5"
+  ],
+  "categorical": [
+    "Genes in mother's side",
+    "Inherited from father",
+    "Maternal gene",
+    "Paternal gene",
+    "Status",
+    "Respiratory Rate (breaths/min)",
+    "Heart Rate (rates/min",
+    "Parental consent",
+    "Follow-up",
+    "Gender",
+    "Birth asphyxia",
+    "Autopsy shows birth defect (if applicable)",
+    "Place of birth",
+    "Folic acid details (peri-conceptional)",
+    "H/O serious maternal illness",
+    "H/O radiation exposure (x-ray)",
+    "H/O substance abuse",
+    "Assisted conception IVF/ART",
+    "History of anomalies in previous pregnancies",
+    "Birth defects",
+    "Blood test result"
+  ],
+  "defaults": {
+    "Patient Age": 7.0,
+    "Genes in mother's side": "Yes",
+    "Inherited from father": "No",
+    "Maternal gene": "Yes",
+    "Paternal gene": "No",
+    "Blood cell count (mcL)": 4.9000352685,
+    "Mother's age": 35.0,
+    "Father's age": 42.0,
+    "Status": "Alive",
+    "Respiratory Rate (breaths/min)": "Normal (30-60)",
+    "Heart Rate (rates/min": "Normal",
+    "Test 1": 0.0,
+    "Test 2": 0.0,
+    "Test 3": 0.0,
+    "Test 4": 1.0,
+    "Test 5": 0.0,
+    "Parental consent": "Yes",
+    "Follow-up": "Low",
+    "Gender": "Ambiguous",
+    "Birth asphyxia": "Yes",
+    "Autopsy shows birth defect (if applicable)": "Not applicable",
+    "Place of birth": "Institute",
+    "Folic acid details (peri-conceptional)": "Yes",
+    "H/O serious maternal illness": "No",
+    "H/O radiation exposure (x-ray)": "Not applicable",
+    "H/O substance abuse": "No",
+    "Assisted conception IVF/ART": "Yes",
+    "History of anomalies in previous pregnancies": "Yes",
+    "No. of previous abortion": 2.0,
+    "Birth defects": "Singular",
+    "White Blood cell count (thousand per microliter)": 7.465056402,
+    "Blood test result": "slightly abnormal",
+    "Symptom 1": 1.0,
+    "Symptom 2": 1.0,
+    "Symptom 3": 1.0,
+    "Symptom 4": 0.0,
+    "Symptom 5": 0.0
+  },
+  "category_options": {
+    "Genes in mother's side": [
+      "No",
+      "Yes"
+    ],
+    "Inherited from father": [
+      "No",
+      "Yes"
+    ],
+    "Maternal gene": [
+      "No",
+      "Yes"
+    ],
+    "Paternal gene": [
+      "No",
+      "Yes"
+    ],
+    "Status": [
+      "Alive",
+      "Deceased"
+    ],
+    "Respiratory Rate (breaths/min)": [
+      "Normal (30-60)",
+      "Tachypnea"
+    ],
+    "Heart Rate (rates/min": [
+      "Normal",
+      "Tachycardia"
+    ],
+    "Parental consent": [
+      "Yes"
+    ],
+    "Follow-up": [
+      "High",
+      "Low"
+    ],
+    "Gender": [
+      "Ambiguous",
+      "Female",
+      "Male"
+    ],
+    "Birth asphyxia": [
+      "No",
+      "No record",
+      "Not available",
+      "Yes"
+    ],
+    "Autopsy shows birth defect (if applicable)": [
+      "No",
+      "Not applicable",
+      "Yes"
+    ],
+    "Place of birth": [
+      "Home",
+      "Institute"
+    ],
+    "Folic acid details (peri-conceptional)": [
+      "No",
+      "Yes"
+    ],
+    "H/O serious maternal illness": [
+      "No",
+      "Yes"
+    ],
+    "H/O radiation exposure (x-ray)": [
+      "-",
+      "No",
+      "Not applicable",
+      "Yes"
+    ],
+    "H/O substance abuse": [
+      "-",
+      "No",
+      "Not applicable",
+      "Yes"
+    ],
+    "Assisted conception IVF/ART": [
+      "No",
+      "Yes"
+    ],
+    "History of anomalies in previous pregnancies": [
+      "No",
+      "Yes"
+    ],
+    "Birth defects": [
+      "Multiple",
+      "Singular"
+    ],
+    "Blood test result": [
+      "abnormal",
+      "inconclusive",
+      "normal",
+      "slightly abnormal"
+    ]
+  }
+}
